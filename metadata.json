@@ -1,0 +1,5 @@
+{
+  "name": "ZkPass Portal Clone",
+  "description": "A high-fidelity clone of the zkPass portal featuring a schema marketplace, dashboard analytics, and simulated Zero-Knowledge proof generation using Gemini AI.",
+  "requestFramePermissions": []
+}
